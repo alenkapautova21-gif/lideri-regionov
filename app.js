@@ -1,20 +1,47 @@
 const folders=[
-{id:"merch",title:"Мерч и фирменная продукция",desc:"Отдельные линейки фирменных предметов и готовые наборы. Внутри — варианты блокнотов, шопперов, ручек и стикерпаков.",cover:"assets/events_03_merch_board.jpg",subfolders:[
-{title:"Блокноты",desc:"Варианты обложек, форматов и оформления блокнотов.",items:[]},
-{title:"Шопперы",desc:"Варианты дизайна и оформления фирменных сумок.",items:[]},
-{title:"Ручки",desc:"Варианты фирменных ручек.",items:[]},
-{title:"Стикерпаки",desc:"Разные варианты стикерпаков как готовой продукции — не отдельные изображения маскота.",items:[]},
-{title:"Фирменные наборы",desc:"Комплекты: блокнот, шоппер, ручка и стикерпак в едином оформлении.",items:[]}
-],items:[["assets/events_03_merch_board.jpg","Общая концепция фирменной продукции"]]},
-{id:"posters",title:"Плакаты и афиши",desc:"Только готовые плакатные и афишные макеты рекламной кампании. Без карточек аудитории, палитры, описания проекта и отдельных изображений персонажа.",cover:"assets/events_01_event_poster.jpg",items:[["assets/events_01_event_poster.jpg","Афиша кампании"]]},
+{id:"merch",title:"Мерч и фирменная продукция",desc:"Загруженные варианты фирменной продукции и визуальные макеты кампании.",cover:"assets/events_03_merch_board.jpg",items:[
+["assets/events_03_merch_board.jpg","Общая концепция фирменной продукции"],
+["assets/creative_0_0.png","Вариант мерча 01"],
+["assets/creative_0_0_1_.png","Вариант мерча 02"],
+["assets/creative_0_0_2_.png","Вариант мерча 03"],
+["assets/creative_0_0_3_.png","Вариант мерча 04"],
+["assets/creative_0_1.png","Вариант мерча 05"],
+["assets/creative_0_1_1_.png","Вариант мерча 06"],
+["assets/creative_0_1_2_.png","Вариант мерча 07"],
+["assets/creative_0_1_3_.png","Вариант мерча 08"],
+["assets/creative_0_1_4_.png","Вариант мерча 09"],
+["assets/creative_0_1_5_.png","Вариант мерча 10"],
+["assets/creative_0_2.png","Вариант мерча 11"],
+["assets/creative_0_2_1_.png","Вариант мерча 12"],
+["assets/creative_0_2_2_.png","Вариант мерча 13"],
+["assets/creative_0_2_3_.png","Вариант мерча 14"],
+["assets/creative_0_2_4_.png","Вариант мерча 15"],
+["assets/creative_0_3.png","Вариант мерча 16"],
+["assets/creative_0_3_1_.png","Вариант мерча 17"],
+["assets/creative_0_3_2_.png","Вариант мерча 18"],
+["assets/creative_0_3_3_.png","Вариант мерча 19"],
+["assets/creative_0_3_4_.png","Вариант мерча 20"]
+]},
+{id:"posters",title:"Плакаты и афиши",desc:"Загруженные плакатные и афишные материалы рекламной кампании.",cover:"assets/events_01_event_poster.jpg",items:[
+["assets/events_01_event_poster.jpg","Афиша кампании"],
+["assets/creative_27737844-ac97-481a-ab27-3b992da3aa4b.jpg","Плакат / визуал 01"],
+["assets/creative_5213125132753249316.jpg","Плакат / визуал 02"],
+["assets/creative_5213125132753249317.jpg","Плакат / визуал 03"],
+["assets/creative_9ce51c38-47fc-43e9-b066-b0684413eb2b.jpg","Плакат / визуал 04"],
+["assets/creative_IMG_0739.JPG","Плакат / визуал 05"],
+["assets/creative_IMG_0819.JPG","Плакат / визуал 06"],
+["assets/creative_IMG_0891.JPG","Плакат / визуал 07"],
+["assets/creative_c9de2271-3e9d-4d59-bf3f-1aee1980f3da.jpg","Плакат / визуал 08"],
+["assets/creative_e5f533e6-0166-455b-bd38-2066c672930f.jpg","Плакат / визуал 09"]
+]},
 {id:"social",title:"Социальные сети",desc:"Публикации, карточки и вертикальные истории для продвижения кампании во ВКонтакте.",cover:"assets/vk_01_post_1080x1350.jpg",items:[
 ["assets/vk_01_post_1080x1350.jpg","Публикация 01"],["assets/vk_02_post_1080x1350.jpg","Публикация 02"],["assets/vk_03_post_1080x1350.jpg","Публикация 03"],["assets/vk_04_post_1080x1350.jpg","Публикация 04"],["assets/vk_carousel_01_1080x1080.jpg","Карточка карусели 01"],["assets/vk_carousel_02_1080x1080.jpg","Карточка карусели 02"],["assets/vk_carousel_03_1080x1080.jpg","Карточка карусели 03"],["assets/vk_story_01_1080x1920.jpg","История 01"],["assets/vk_story_02_1080x1920.jpg","История 02"],["assets/vk_story_03_1080x1920.jpg","История 03"]]},
-{id:"mascot",title:"Маскот Лир",desc:"Отдельная библиотека утверждённого образа Лира. Старый вариант персонажа с неподходящими ушами не используем.",cover:null,subfolders:[
+{id:"mascot",title:"Маскот Лир",desc:"Раздел для утверждённых изображений Лира. Старый вариант персонажа не используется.",cover:null,subfolders:[
 {title:"Основной портрет Лира",desc:"Главный утверждённый образ персонажа.",items:[]},
-{title:"Эмоции и выражения",desc:"Отдельная серия эмоций Лира.",items:[]},
-{title:"Позы и действия",desc:"Разные позы и положения персонажа.",items:[]},
-{title:"Лир на фирменной продукции",desc:"Примеры размещения утверждённого персонажа на мерче.",items:[]},
-{title:"Лир в игре",desc:"Образ и состояния персонажа в интерактивной игре.",items:[]}
+{title:"Эмоции и выражения",desc:"Серия эмоций Лира.",items:[]},
+{title:"Позы и действия",desc:"Позы и действия персонажа.",items:[]},
+{title:"Лир на фирменной продукции",desc:"Размещение утверждённого образа на мерче.",items:[]},
+{title:"Лир в игре",desc:"Образ персонажа в интерактивной игре.",items:[]}
 ],items:[]}
 ];
 const grid=document.getElementById("folderGrid"),modal=document.getElementById("folderModal"),gallery=document.getElementById("modalGallery");
